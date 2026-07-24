@@ -18,7 +18,7 @@ beforeEach(async () => {
             "email": "admin@admin.com",
             "password": "admin123"
         })
-        .stores('data.authUser.token')
+        .returns('data.authUser.token')
 
 })
 
